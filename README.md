@@ -15,5 +15,7 @@ Performans Metrikleri: Modelin başarısı; doğruluk (accuracy), kesinlik (prec
 
 Kullanılan Teknolojiler:
 Python: Pandas, NumPy (Veri yönetimi)
+
 Matplotlib & Seaborn: (Veri görselleştirme)
+
 Scikit-Learn: (Makine öğrenmesi modelleme ve değerlendirme)
