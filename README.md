@@ -1,4 +1,6 @@
 Kalp Hastalığı Risk Tahmini - Makine Öğrenmesi Analizi (Heart Disease Prediction)
+
+
 Bu çalışma, hastaların klinik verilerini kullanarak kalp hastalığı varlığını tahmin etmeye yönelik bir makine öğrenmesi projesidir. Proje, veri ön işleme, keşifsel veri analizi (EDA) ve sınıflandırma modellerinin uygulanmasını içermektedir.
 
 Öne Çıkan Özellikler:
